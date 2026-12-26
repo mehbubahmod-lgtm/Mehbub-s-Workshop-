@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mono_primary">#FF0F172A</color>
+    <color name="mono_primary_dark">#FF020617</color>
+    <color name="mono_primary_light">#FF64748B</color>
+    <color name="mono_surface_light">#FFFFFFFF</color>
+    <color name="mono_background_light">#FFEBF0F6</color>
+    <color name="mono_background_dark">#FF020617</color>
+    <color name="mono_ink_dark">#FF0F172A</color>
+    <color name="mono_ink_light">#FFF1F5F9</color>
+</resources>

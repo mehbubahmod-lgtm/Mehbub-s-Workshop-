@@ -1,0 +1,6 @@
+{
+  "name": "মেহবুবের কর্মশালা",
+  "description": "মেহবুবের নথি, ড্রাইভ ও স্ক্যানার — গুগল অ্যাকাউন্টে সিঙ্ক করা একটি সম্পূর্ণ ড্যাশবোর্ড কর্মশালা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
